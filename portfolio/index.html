@@ -244,8 +244,32 @@ header.top {
 .spec-disclaimer {
   font-size: 0.83rem;
   color: var(--muted);
+  margin-bottom: 44px;
+}
+.cat2-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 26px;
+  align-items: center;
   margin-bottom: 52px;
 }
+@media (max-width: 780px) {
+  .cat2-box { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
+}
+.policy-banner {
+  background: var(--accent-soft);
+  border: 1px solid #c7d7fe;
+  border-radius: 12px;
+  padding: 15px 18px;
+  font-size: 0.89rem;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.policy-banner strong { color: var(--accent); }
 section.block {
   margin-bottom: 54px;
 }
@@ -426,8 +450,12 @@ footer.studio-footer strong { color: var(--ink); }
     <p>We produce modular 15–18 second vertical video ads (9:16) for TikTok Shop US and Meta Ads. Three distinct AI-presenter opening hooks test your buyer angle in seconds 0–3, while 100% real camera footage of your product proves how it works—delivered in 72–96 hours with zero creator shipping delays.</p>
   </div>
 
+  <div class="policy-banner">
+    <strong>Flexible Variable Isolation:</strong> The 3 serum ads below showcase 3 different US presenters (Chloe, Emily, Maya) so you can preview our casting range. On paid orders, you can choose <strong>(1) Single-Persona Lock</strong> (same presenter across all 3 hooks for pure copy testing) or <strong>(2) Multi-Persona Split</strong>.
+  </div>
+
   <div class="toolbar">
-    <div class="toolbar-note">Compare three distinct opening hooks paired with one shared crystal-clear watery serum demo (with persona-matched voiceover).</div>
+    <div class="toolbar-note">Category 1 (Skincare) · Three opening hooks paired with one shared crystal-clear watery serum demo.</div>
     <div class="mode-switch">
       <button class="mode-btn active" data-mode="captioned" onclick="setMode('captioned')">Captioned export</button>
       <button class="mode-btn" data-mode="clean" onclick="setMode('clean')">Clean export</button>
@@ -500,7 +528,32 @@ footer.studio-footer strong { color: var(--ink); }
       Every texture, bottle, and application shot uses real camera footage—never hallucinated AI products.
     </div>
   </div>
-  <p class="spec-disclaimer">Note: The three videos above are self-produced spec demos built with unbranded studio footage to demonstrate our modular A/B/C testing structure. Paid client projects use 100% brand-supplied product clips. All AI presenters are disclosed on screen.</p>
+  <p class="spec-disclaimer">Note: The videos on this page are self-produced spec demos built with unbranded footage to demonstrate our modular A/B/C testing structure. Paid client projects use 100% brand-supplied product clips. All AI presenters are disclosed on screen.</p>
+
+  <section class="block">
+    <h2>Category 2 · Home &amp; Kitchen Problem-Solver Demo</h2>
+    <p class="section-sub">The exact same modular structure works across kitchenware, home organization, and everyday problem-solving physical products.</p>
+    <div class="cat2-box">
+      <div class="video-frame">
+        <video controls playsinline preload="metadata"
+          poster="../posters/emily_ref_9x16.png"
+          src="../videos/SpecAd_Kitchen_Cloth_9x16_Captioned.mp4"
+          data-cap="../videos/SpecAd_Kitchen_Cloth_9x16_Captioned.mp4"
+          data-clean="../videos/SpecAd_Kitchen_Cloth_9x16_Clean.mp4"></video>
+      </div>
+      <div>
+        <div class="card-head" style="margin-bottom:10px">
+          <span class="hook-title">Home &amp; Kitchen · Waffle-Weave Microfiber Cloth</span>
+          <span class="persona-pill">Emily · Everyday frustration hook</span>
+        </div>
+        <div class="quote-box" style="margin-bottom:14px">
+          <div class="quote-en">"How is the counter this wet? You literally washed one cup."</div>
+          <div class="quote-sub">3.7s frustration callout → cuts directly into real faucet splash, fast plate drying, and dry stone counter proof.</div>
+        </div>
+        <p style="font-size:0.91rem;color:var(--muted)">Use the Captioned / Clean toggle above to inspect both delivery masters. Every claim stays 100% grounded in what the camera visibly proves.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="block">
     <h2>Built for disciplined paid-social testing</h2>
@@ -539,6 +592,12 @@ footer.studio-footer strong { color: var(--ink); }
         </thead>
         <tbody>
           <tr>
+            <td><strong>Single-Ad Pilot</strong><br><span style="font-size:0.8rem;color:var(--muted)">First-order trial</span></td>
+            <td>1 product · 1 AI presenter opening hook + 1 real-footage demo body = <strong>1 finished vertical ad</strong> (Captioned + Clean + SRT, 1 revision)</td>
+            <td>48–72 hours</td>
+            <td class="price-highlight">$120<span class="price-save">First-order pilot</span></td>
+          </tr>
+          <tr>
             <td><strong>3-Hook Test Pack</strong></td>
             <td>1 product · 1 shared real-footage demo body + <strong>3 distinct opening hooks (3 finished ads)</strong> · 1 revision round + <strong>1 free lowest-hook replacement after 7-day data share</strong></td>
             <td>3–4 business days</td>
@@ -558,6 +617,16 @@ footer.studio-footer strong { color: var(--ink); }
           </tr>
         </tbody>
       </table>
+    </div>
+    <div class="diff-grid" style="margin-top:16px">
+      <div class="diff-item">
+        <h3>Have raw phone or PDP clips? ($0 extra)</h3>
+        <p>Send existing smartphone B-roll, PDP clips, or creator raw footage—no product shipping needed, delivered in 48–96 hours.</p>
+      </div>
+      <div class="diff-item">
+        <h3>Only have static product photos right now?</h3>
+        <p>We include a free <strong>5-Minute 3-Shot Smartphone Filming Guide</strong> so your team can record clean 4K vertical product clips on any iPhone before editing starts (we decline static-image-only slideshows so every ad has real product proof).</p>
+      </div>
     </div>
   </section>
   

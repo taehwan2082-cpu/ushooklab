@@ -243,8 +243,32 @@ header.top {
 .spec-disclaimer {
   font-size: 0.83rem;
   color: var(--muted);
+  margin-bottom: 44px;
+}
+.cat2-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 26px;
+  align-items: center;
   margin-bottom: 52px;
 }
+@media (max-width: 780px) {
+  .cat2-box { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
+}
+.policy-banner {
+  background: var(--accent-soft);
+  border: 1px solid #c7d7fe;
+  border-radius: 12px;
+  padding: 15px 18px;
+  font-size: 0.89rem;
+  color: var(--ink);
+  margin-bottom: 18px;
+}
+.policy-banner strong { color: var(--accent); }
 section.block {
   margin-bottom: 54px;
 }
@@ -425,8 +449,12 @@ footer.studio-footer strong { color: var(--ink); }
     <p>미국 틱톡샵(TikTok Shop US)과 북미 메타 광고용 15~18초 세로형 테스트 소재를 제작합니다. 미국 현지로 샘플을 국제배송하고 3주씩 기다릴 필요 없이, 한국어로 소통하며 3~5영업일 안에 어떤 첫마디가 스크롤을 멈추는지 비교 테스트하세요.</p>
   </div>
 
+  <div class="policy-banner">
+    <strong>변수 통제 방식 선택 가능:</strong> 아래 세럼 샘플 3편은 스튜디오의 미국인 진행자 라인업(Chloe · Emily · Maya)을 한눈에 보여드리기 위해 각 훅에 다른 인물을 배치했습니다. 실제 3편 팩 발주 시에는 <strong>① 동일 페르소나 1인 고정 × 첫 3초 대사만 3종 변경(순수 카피 A/B/C 통제)</strong> 또는 <strong>② 다인종 페르소나 3인 배치(타깃 오디언스 비교)</strong> 중 목적에 맞춰 선택하실 수 있습니다.
+  </div>
+
   <div class="toolbar">
-    <div class="toolbar-note">투명 워터리 세럼 실사 시연 본문 1개에 첫 3초 오프닝 3종(페르소나별 보이스 매칭)을 결합한 A/B/C 데모입니다.</div>
+    <div class="toolbar-note">카테고리 1 (K-뷰티 스킨케어) · 투명 워터리 세럼 실사 본문 1개 + 첫 3초 오프닝 3종 비교</div>
     <div class="mode-switch">
       <button class="mode-btn active" data-mode="captioned" onclick="setMode('captioned')">영문 캡션 포함본</button>
       <button class="mode-btn" data-mode="clean" onclick="setMode('clean')">자막 없는 클린본</button>
@@ -499,7 +527,32 @@ footer.studio-footer strong { color: var(--ink); }
       제형·발림성·패키지는 AI로 생성하지 않고 브랜드의 실제 촬영 클립만 연결해 제품 왜곡을 원천 차단합니다.
     </div>
   </div>
-  <p class="spec-disclaimer">※ 위 3편은 모듈형 A/B/C 테스트 구조를 보여드리기 위해 스튜디오가 자체 제작한 가상 제품 데모(Spec Ad)이며, 실제 의뢰 프로젝트는 100% 귀사가 제공하신 실제 제품 촬영본으로 제작됩니다. 모든 AI 진행자는 화면 내 투명하게 공시됩니다.</p>
+  <p class="spec-disclaimer">※ 위 샘플은 모듈형 A/B/C 테스트 구조를 보여드리기 위해 스튜디오가 자체 제작한 가상 제품 데모(Spec Ad)이며, 실제 의뢰 프로젝트는 100% 귀사가 제공하신 실제 제품 촬영본으로 제작됩니다. 모든 AI 진행자는 화면 내 투명하게 공시됩니다.</p>
+
+  <section class="block">
+    <h2>카테고리 2 (주방 · 리빙 문제해결형) 16초 완성 샘플</h2>
+    <p class="section-sub">뷰티 외에 주방·생활용품·소형가전 등 기능 시연이 핵심인 수출 브랜드 및 종합 대행사 클라이언트에 동일하게 적용되는 포맷입니다.</p>
+    <div class="cat2-box">
+      <div class="video-frame">
+        <video controls playsinline preload="metadata"
+          poster="../posters/emily_ref_9x16.png"
+          src="../videos/SpecAd_Kitchen_Cloth_9x16_Captioned.mp4"
+          data-cap="../videos/SpecAd_Kitchen_Cloth_9x16_Captioned.mp4"
+          data-clean="../videos/SpecAd_Kitchen_Cloth_9x16_Clean.mp4"></video>
+      </div>
+      <div>
+        <div class="card-head" style="margin-bottom:10px">
+          <span class="hook-title">Home &amp; Kitchen · 와플 극세사 주방 행주 데모</span>
+          <span class="persona-pill">Emily · 일상 불편 공감형 훅</span>
+        </div>
+        <div class="quote-box" style="margin-bottom:14px">
+          <div class="quote-en">"How is the counter this wet? You literally washed one cup."</div>
+          <div class="quote-sub">상판이 왜 이렇게까지 젖었죠? 컵 딱 하나 씻었잖아요. → 3.7초부터 컵 세척 물튀김 · 와플 극세사 건조 · 보송한 상판 실사 직결</div>
+        </div>
+        <p style="font-size:0.91rem;color:var(--muted)">미국 아마존·틱톡샵 리빙 카테고리에서 전환율이 가장 높은 <strong>'일상 짜증 3초 지적(AI 진행자) → 즉각적인 물리적 해결 시연(100% 실사)'</strong> 공식입니다. 상단 우측 스위치로 캡션본/클린본을 동일하게 전환해 확인하실 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
 
   <section class="block">
     <h2>기존 현지 크리에이터 섭외와 무엇이 다른가요?</h2>
@@ -563,6 +616,16 @@ footer.studio-footer strong { color: var(--ink); }
           </tr>
         </tbody>
       </table>
+    </div>
+    <div class="diff-grid" style="margin-top:16px">
+      <div class="diff-item">
+        <h3>실사 영상 보유 브랜드 (추가 비용 0원)</h3>
+        <p>스마트폰 원본 영상, 상세페이지 GIF용 촬영본, 기존 바이럴 클립이 있으시면 추가 촬영비 없이 위 패키지 금액 그대로 3~4영업일 내 납품됩니다.</p>
+      </div>
+      <div class="diff-item">
+        <h3>실사 영상이 없고 사진만 있는 경우 (2가지 옵션)</h3>
+        <p><strong>① 무료(0원):</strong> 사무실 창가에서 스마트폰으로 5분 만에 찍는 '3컷 촬영 가이드' 제공<br><strong>② 국내 택배 대행 촬영(+15만 원 / +2영업일):</strong> 스튜디오로 제품 1개 택배 발송 시 4K 세로형 손·제형·시연 클로즈업 4~5컷 직접 촬영 후 원본까지 함께 제공</p>
+      </div>
     </div>
   </section>
 
