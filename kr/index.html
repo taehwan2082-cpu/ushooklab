@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>US Hook Lab | 미국 진출 K-브랜드 영어 숏폼 광고 스튜디오</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
+<style>
+:root {
+  --bg: #f6f8fb;
+  --surface: #ffffff;
+  --ink: #131924;
+  --muted: #525e70;
+  --border: #dfe5ef;
+  --accent: #1d4ed8;
+  --accent-soft: #eff4ff;
+  --tag-bg: #eef2f7;
+  --ok-bg: #ecfdf5;
+  --ok-ink: #065f46;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Pretendard Variable", "Pretendard", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 40px 24px 72px;
+}
+header.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 38px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.brand {
+  font-weight: 700;
+  font-size: 1.08rem;
+  letter-spacing: -0.01em;
+}
+.brand-sub {
+  font-weight: 500;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-left: 6px;
+}
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  border: 0;
+  cursor: pointer;
+}
+.nav-cta:hover { opacity: 0.92; }
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+}
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid #c7d7fe;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.hero {
+  max-width: 780px;
+  margin-bottom: 34px;
+}
+.hero h1 {
+  font-size: clamp(1.85rem, 3.3vw, 2.6rem);
+  line-height: 1.22;
+  letter-spacing: -0.025em;
+  margin-bottom: 14px;
+}
+.hero p {
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 66ch;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.toolbar-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.mode-switch {
+  display: inline-flex;
+  background: var(--tag-bg);
+  padding: 4px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+.mode-btn {
+  border: 0;
+  background: transparent;
+  padding: 7px 14px;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--muted);
+  cursor: pointer;
+}
+.mode-btn.active {
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(19, 25, 36, 0.08);
+}
+.stage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 20px;
+}
+@media (max-width: 900px) {
+  .stage-grid { grid-template-columns: 1fr; max-width: 400px; margin-inline: auto; }
+}
+.phone-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.hook-title {
+  font-weight: 700;
+  font-size: 0.98rem;
+}
+.persona-pill {
+  font-size: 0.8rem;
+  background: var(--accent-soft);
+  color: var(--accent);
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.video-frame {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  background: #0f141d;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+.video-frame video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.quote-box {
+  background: var(--bg);
+  border-radius: 8px;
+  padding: 11px 13px;
+  font-size: 0.88rem;
+}
+.quote-en {
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 3px;
+}
+.quote-sub {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+.timeline-bar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 16px;
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  gap: 14px;
+}
+@media (max-width: 720px) {
+  .timeline-bar { grid-template-columns: 1fr; }
+}
+.tl-seg {
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+.tl-ai {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+}
+.tl-real {
+  background: var(--bg);
+  border-left: 3px solid var(--ink);
+}
+.tl-seg strong { display: block; margin-bottom: 3px; font-size: 0.92rem; }
+.spec-disclaimer {
+  font-size: 0.83rem;
+  color: var(--muted);
+  margin-bottom: 52px;
+}
+section.block {
+  margin-bottom: 54px;
+}
+section.block h2 {
+  font-size: 1.42rem;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+.section-sub {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin-top: -8px;
+  margin-bottom: 16px;
+}
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+@media (max-width: 720px) {
+  .diff-grid { grid-template-columns: 1fr; }
+}
+.diff-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.diff-item h3 {
+  font-size: 1.02rem;
+  margin-bottom: 7px;
+}
+.diff-item p {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+.table-scroll {
+  overflow-x: auto;
+}
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.price-table th, .price-table td {
+  text-align: left;
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+  vertical-align: top;
+}
+.price-table th {
+  background: var(--tag-bg);
+  font-weight: 700;
+}
+.price-table tr:last-child td { border-bottom: 0; }
+.price-highlight {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+  font-size: 1.02rem;
+}
+.price-save {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ok-ink);
+  margin-top: 3px;
+}
+.contact-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 28px;
+}
+.contact-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 22px;
+}
+.contact-top h3 { font-size: 1.22rem; margin-bottom: 6px; }
+.contact-top p { color: var(--muted); font-size: 0.93rem; max-width: 58ch; }
+.email-bar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  padding: 8px 10px 8px 14px;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+.email-addr {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  user-select: all;
+}
+.brief-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+@media (max-width: 820px) {
+  .brief-grid { grid-template-columns: 1fr; }
+}
+.field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.field input, .field select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 0.91rem;
+  font-family: inherit;
+  background: var(--bg);
+  color: var(--ink);
+}
+.field input:focus, .field select:focus {
+  outline: 2px solid var(--accent);
+  background: #fff;
+}
+.action-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.copy-toast {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ok-ink);
+  background: var(--ok-bg);
+  padding: 6px 12px;
+  border-radius: 6px;
+  display: none;
+}
+.copy-toast.show { display: inline-block; }
+footer.studio-footer {
+  margin-top: 56px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+footer.studio-footer strong { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">US Hook Lab<span class="brand-sub">· 북미향 숏폼 광고 크리에이티브 스튜디오</span></div>
+    <a class="nav-cta" href="#contact">무료 영어 훅 3종 기획안 받기</a>
+  </header>
+
+  <div class="hero">
+    <h1>미국 광고 소재, 제품 자료만 주시면 영어 훅 3개로 돌려드립니다</h1>
+    <p>미국 틱톡샵(TikTok Shop US)과 북미 메타 광고용 15~18초 세로형 테스트 소재를 제작합니다. 미국 현지로 샘플을 국제배송하고 3주씩 기다릴 필요 없이, 한국어로 소통하며 3~5영업일 안에 어떤 첫마디가 스크롤을 멈추는지 비교 테스트하세요.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="toolbar-note">투명 워터리 세럼 실사 시연 본문 1개에 첫 3초 오프닝 3종(페르소나별 보이스 매칭)을 결합한 A/B/C 데모입니다.</div>
+    <div class="mode-switch">
+      <button class="mode-btn active" data-mode="captioned" onclick="setMode('captioned')">영문 캡션 포함본</button>
+      <button class="mode-btn" data-mode="clean" onclick="setMode('clean')">자막 없는 클린본</button>
+    </div>
+  </div>
+
+  <div class="stage-grid">
+    <article class="phone-card">
+      <div class="card-head">
+        <span class="hook-title">Hook A · 루틴 호기심형</span>
+        <span class="persona-pill">Chloe (코리안 아메리칸)</span>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata"
+          poster="../posters/chloe_ref_9x16.png"
+          src="../videos/SpecAd_Serum_HookA_9x16_Captioned.mp4"
+          data-cap="../videos/SpecAd_Serum_HookA_9x16_Captioned.mp4"
+          data-clean="../videos/SpecAd_Serum_HookA_9x16_Clean.mp4"></video>
+      </div>
+      <div class="quote-box">
+        <div class="quote-en">"There's one K-beauty step everybody rushes. It's this one."</div>
+        <div class="quote-sub">K-뷰티에서 다들 대충 넘기는 단계가 하나 있어요. 바로 이거예요.</div>
+      </div>
+    </article>
+
+    <article class="phone-card">
+      <div class="card-head">
+        <span class="hook-title">Hook B · 습관 멈춤형</span>
+        <span class="persona-pill">Emily (미국 밀레니얼)</span>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata"
+          poster="../posters/emily_ref_9x16.png"
+          src="../videos/SpecAd_Serum_HookB_9x16_Captioned.mp4"
+          data-cap="../videos/SpecAd_Serum_HookB_9x16_Captioned.mp4"
+          data-clean="../videos/SpecAd_Serum_HookB_9x16_Clean.mp4"></video>
+      </div>
+      <div class="quote-box">
+        <div class="quote-en">"If you're rubbing your serum in, pause for a sec."</div>
+        <div class="quote-sub">세럼을 문질러 바르고 계신다면, 잠깐만 멈춰보세요.</div>
+      </div>
+    </article>
+
+    <article class="phone-card">
+      <div class="card-head">
+        <span class="hook-title">Hook C · 투명 제형 강조형</span>
+        <span class="persona-pill">Maya (라틴 아메리칸)</span>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata"
+          poster="../posters/maya_ref_9x16.png"
+          src="../videos/SpecAd_Serum_HookC_9x16_Captioned.mp4"
+          data-cap="../videos/SpecAd_Serum_HookC_9x16_Captioned.mp4"
+          data-clean="../videos/SpecAd_Serum_HookC_9x16_Clean.mp4"></video>
+      </div>
+      <div class="quote-box">
+        <div class="quote-en">"Sorry, but can we just look at this texture?"</div>
+        <div class="quote-sub">잠깐만요, 이 투명한 워터리 제형부터 먼저 보고 갈까요?</div>
+      </div>
+    </article>
+  </div>
+
+  <div class="timeline-bar">
+    <div class="tl-seg tl-ai">
+      <strong>0~3.3초: 미국인 AI 진행자 오프닝 3종 (Muse 2.0)</strong>
+      타깃 오디언스와 구매 동기가 다른 3가지 첫마디로 3초 시청 유지율(Thumbstop Rate)을 정밀 비교합니다.
+    </div>
+    <div class="tl-seg tl-real">
+      <strong>3.3~18.5초: 100% 실제 제품 촬영 본문 + 페르소나 매칭 원어민 보이스</strong>
+      제형·발림성·패키지는 AI로 생성하지 않고 브랜드의 실제 촬영 클립만 연결해 제품 왜곡을 원천 차단합니다.
+    </div>
+  </div>
+  <p class="spec-disclaimer">※ 위 3편은 모듈형 A/B/C 테스트 구조를 보여드리기 위해 스튜디오가 자체 제작한 가상 제품 데모(Spec Ad)이며, 실제 의뢰 프로젝트는 100% 귀사가 제공하신 실제 제품 촬영본으로 제작됩니다. 모든 AI 진행자는 화면 내 투명하게 공시됩니다.</p>
+
+  <section class="block">
+    <h2>기존 현지 크리에이터 섭외와 무엇이 다른가요?</h2>
+    <div class="diff-grid">
+      <div class="diff-item">
+        <h3>국제택배·잠수 리스크 없이 3~5영업일 납품</h3>
+        <p>미국으로 샘플을 보내고 3~4주씩 기다릴 필요가 없습니다. 한국 본사가 이미 보유한 제품 제형 영상이나 상세페이지 원본 클립만으로 즉시 제작합니다.</p>
+      </div>
+      <div class="diff-item">
+        <h3>번역투가 아닌 미국 구어체 + 국문 뜻 대조표</h3>
+        <p>처음부터 미국 소비자가 쓰는 자연스러운 영어 구어체로 기획하며, 내부 컨펌이 쉽도록 모든 문장에 한국어 의미와 소구 가설을 병기해 드립니다.</p>
+      </div>
+      <div class="diff-item">
+        <h3>미국 FTC · FDA 화장품 광고 가드레일 준수</h3>
+        <p>AI 진행자에게 허위 1인칭 체험담이나 의학적 효능 표현(cures acne 등)을 시키지 않고, 안전한 루틴·제형 큐레이션 화법으로 광고 계정 리스크를 막습니다.</p>
+      </div>
+      <div class="diff-item">
+        <h3>영문 캡션본 + 클린본 + SRT + 대행사 화이트라벨</h3>
+        <p>틱톡샵과 메타 광고 관리자에서 바로 효율을 비교할 수 있도록 파일 규격을 정리해 납품하며, 글로벌 마케팅 대행사의 화이트라벨 파트너 공급도 지원합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>제작 패키지 및 단가표</h2>
+    <p class="section-sub">모든 3편 테스트 팩은 <strong>공통 실사 시연 본문 1개 + 서로 다른 첫 3초 오프닝 훅 3종 = 완성 광고 3편</strong>(각 영문 캡션본·클린본·SRT 포함) 기준입니다. 견적서·인보이스 발행 및 정산 방식을 유연하게 지원합니다.</p>
+    <div class="table-scroll">
+      <table class="price-table">
+        <thead>
+          <tr>
+            <th>패키지</th>
+            <th>제공 구성 (1080×1920 9:16 MP4, 캡션본 + 클린본 + SRT)</th>
+            <th>납기</th>
+            <th>금액</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>얼리버드 프리테스트 팩</strong><br><span style="font-size:0.8rem;color:var(--muted)">최초 3개사 포트폴리오 공개 조건</span></td>
+            <td>제품 1개 · 공통 실사 본문 1개 + 영어 오프닝 훅 3종 = <strong>완성본 3편</strong> (수정 1회 포함)</td>
+            <td>3~4영업일</td>
+            <td class="price-highlight">35만 원<span class="price-save">첫 거래 전용 특가</span></td>
+          </tr>
+          <tr>
+            <td><strong>US Hook 스탠다드 팩</strong></td>
+            <td>제품 1개 · 공통 실사 본문 1개 + 영어 오프닝 훅 3종 = <strong>완성본 3편</strong> + <strong>7일 집행 데이터 공유 시 하위 훅 1종 무상 재제작</strong></td>
+            <td>3~5영업일</td>
+            <td class="price-highlight">49만 원</td>
+          </tr>
+          <tr>
+            <td><strong>다인종 페르소나 스케일 팩</strong></td>
+            <td>제품 1~2개 · 실사 본문 최대 2개 × 미국인 페르소나 2~3명 조합 = <strong>완성본 6편</strong> (틱톡샵·메타 CTA 분리 제공)</td>
+            <td>5~6영업일</td>
+            <td class="price-highlight">79만 원<span class="price-save">단건 2회 대비 19만 원 절감</span></td>
+          </tr>
+          <tr>
+            <td><strong>글로벌 월간 정기 플랜</strong></td>
+            <td>매월 신규 실사 본문 4개 × 각 영어 훅 3종 = <strong>월 12편 정기 공급</strong> + 주간 배치 납품 &amp; 월간 성과 리뷰</td>
+            <td>매주 3편</td>
+            <td class="price-highlight">월 149만 원<span class="price-save">6편 팩 2회 대비 추가 할인</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-card">
+    <div class="contact-top">
+      <div>
+        <h3>우리 제품에 맞는 영어 훅 3가지를 먼저 무료로 받아보세요</h3>
+        <p>판매 중인 아마존·틱톡샵 또는 국내 상세페이지 링크 하나만 남겨주시면, 영업일 24시간 이내에 해당 제품에 바로 쓸 수 있는 미국형 첫 3초 영어 훅 3종 대본을 먼저 보내드립니다.</p>
+      </div>
+      <div>
+        <div class="email-bar">
+          <span class="email-addr">taehwan20160901@gmail.com</span>
+          <button type="button" class="btn-secondary" onclick="copyEmailOnly('ko')">이메일 주소 복사</button>
+        </div>
+        <div style="margin-top:6px"><span id="email-toast" class="copy-toast"></span></div>
+      </div>
+    </div>
+
+    <div class="brief-grid">
+      <div class="field">
+        <label for="f-brand">브랜드 / 회사명</label>
+        <input id="f-brand" type="text" placeholder="예: 〇〇코스메틱 / 〇〇글로벌 에이전시">
+      </div>
+      <div class="field">
+        <label for="f-url">제품 페이지 링크 (아마존·틱톡샵·자사몰)</label>
+        <input id="f-url" type="url" placeholder="https://...">
+      </div>
+      <div class="field">
+        <label for="f-clips">제품 실사 영상 보유 여부</label>
+        <select id="f-clips">
+          <option value="보유 중 (스마트폰·상세페이지 촬영본 있음)">보유 중 (스마트폰·상세페이지 촬영본 있음)</option>
+          <option value="일부 보유 (제형·사용 컷 확인 필요)">일부 보유 (제형·사용 컷 확인 필요)</option>
+          <option value="대행사 파트너십 / 화이트라벨 단가 문의">대행사 파트너십 / 화이트라벨 단가 문의</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="action-row">
+      <button type="button" class="nav-cta btn-accent" onclick="openGmailCompose('ko')">Gmail 웹으로 1초 만에 보내기</button>
+      <button type="button" class="btn-secondary" onclick="copyFullInquiry('ko')">문의 양식 복사 (네이버·사내메일 붙여넣기용)</button>
+      <button type="button" class="btn-ghost" onclick="openDefaultMail('ko')">기본 메일 앱 열기</button>
+      <span id="form-toast" class="copy-toast"></span>
+    </div>
+  </section>
+
+  <footer class="studio-footer">
+    <div>
+      <strong>US Hook Lab</strong> · 북미향 페이드 소셜 숏폼 크리에이티브 스튜디오<br>
+      운영 · 총괄 프로듀서: 이태환 (Taehwan Lee) · 소재지: 서울특별시 (Seoul, Republic of Korea)
+    </div>
+    <div>
+      비즈니스 · 대행사 파트너십 문의: <strong>taehwan20160901@gmail.com</strong><br>
+      평일 10:00–19:00 KST (문의 접수 후 영업일 24시간 이내 회신)
+    </div>
+  </footer>
+</div>
+<script>
+function setMode(mode) {
+  document.querySelectorAll('.mode-btn').forEach(b => {
+    b.classList.toggle('active', b.dataset.mode === mode);
+  });
+  document.querySelectorAll('video[data-cap]').forEach(v => {
+    const wasPlaying = !v.paused;
+    const t = v.currentTime;
+    v.src = mode === 'captioned' ? v.dataset.cap : v.dataset.clean;
+    v.currentTime = t;
+    if (wasPlaying) v.play();
+  });
+}
+
+const STUDIO_EMAIL = "taehwan20160901@gmail.com";
+
+function flashToast(id, msg) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(el._timer);
+  el._timer = setTimeout(() => el.classList.remove('show'), 3200);
+}
+
+async function copyTextSafe(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  document.execCommand('copy');
+  document.body.removeChild(ta);
+}
+
+async function copyEmailOnly(lang) {
+  await copyTextSafe(STUDIO_EMAIL);
+  flashToast('email-toast', lang === 'ko' ? '이메일 주소가 복사되었습니다.' : 'Email address copied.');
+}
+
+function buildInquiryPayload(lang) {
+  const brand = (document.getElementById('f-brand')?.value || '').trim();
+  const url = (document.getElementById('f-url')?.value || '').trim();
+  const clips = (document.getElementById('f-clips')?.value || '').trim();
+  if (lang === 'ko') {
+    const subject = `[US Hook Lab 무료 훅 3종 요청] ${brand || '브랜드/회사명'}`;
+    const body = [
+      '안녕하세요, US Hook Lab 쇼룸을 보고 무료 첫 3초 영어 훅 3종 기획안을 요청드립니다.',
+      '',
+      `• 브랜드 / 회사명: ${brand || '(입력해 주세요)'}`,
+      `• 제품 페이지 링크(아마존·틱톡샵·자사몰): ${url || '(링크를 붙여넣어 주세요)'}`,
+      `• 제품 실사 촬영본 보유 여부: ${clips}`,
+      '',
+      '검토 후 회신 부탁드립니다. 감사합니다.'
+    ].join('\n');
+    return { subject, body };
+  }
+  const subject = `3 Free Hook Concepts Request — ${brand || 'Our Brand'}`;
+  const body = [
+    'Hi Taehwan,',
+    '',
+    'We checked out the US Hook Lab showroom and would like 3 free opening hook scripts for our product:',
+    '',
+    `• Brand: ${brand || '(Brand name)'}`,
+    `• Product URL: ${url || '(Shopify / Amazon / TikTok Shop link)'}`,
+    `• Existing raw product clips: ${clips}`,
+    '',
+    'Thanks!'
+  ].join('\n');
+  return { subject, body };
+}
+
+function openGmailCompose(lang) {
+  const { subject, body } = buildInquiryPayload(lang);
+  const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(STUDIO_EMAIL)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.open(gmailUrl, '_blank', 'noopener');
+}
+
+async function copyFullInquiry(lang) {
+  const { subject, body } = buildInquiryPayload(lang);
+  const full = `To: ${STUDIO_EMAIL}\nSubject: ${subject}\n\n${body}`;
+  await copyTextSafe(full);
+  flashToast('form-toast', lang === 'ko' ? '받는 사람 + 문의 양식이 복사되었습니다. 사용 중인 메일함에 붙여넣어 보내주세요!' : 'Recipient + brief copied! Paste into any email client.');
+}
+
+function openDefaultMail(lang) {
+  const { subject, body } = buildInquiryPayload(lang);
+  window.location.href = `mailto:${STUDIO_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+</script>
+</body>
+</html>
